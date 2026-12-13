@@ -1,7 +1,7 @@
 # Dilruk-Ambahera
 
 
-<h1 align="center">Hi there, I'm Hiran 👋</h1>
+<h1 align="center">Hi there, I'm Dilruk Ambahera 👋</h1>
 
 <h3 align="center">
 Computer Science Graduate | Software Developer | AI Enthusiast
