@@ -43,15 +43,73 @@ I am a Computer Science graduate with an interest in software engineering, artif
 
 ---
 
+
 ## Selected Projects
 
-| Project | Overview | Technologies / Status |
-| :--- | :--- | :--- |
-| **NeuroBloom** | Personal development and mental wellness application, with a focus on habits, mindfulness and intelligent guidance. | Flutter, Dart, Firebase · Active development |
-| **Peacock Paradise** | Travel website with destination articles and a custom editorial content management system. | Next.js, React, JavaScript |
-| **Taffy Tales** | E-commerce platform for sweets and gift boxes in Sri Lanka. | In development |
-| **The Human Condition** | Atmospheric, Metroidvania-inspired game concept and prototype. | Prototype |
-| **Warehouse Management System** | Desktop inventory management application using a three-tier architecture. | C#, .NET, ADO.NET |
+<table width="100%">
+  <tr>
+    <td width="100%">
+      <h3>NeuroBloom</h3>
+      <p>An intelligent personal development and mental wellness application focused on mindfulness, habit formation and personal growth.</p>
+      <img src="https://img.shields.io/badge/Flutter-252A34?style=flat-square&logo=flutter&logoColor=79A9C9" alt="Flutter" />
+      <img src="https://img.shields.io/badge/Dart-252A34?style=flat-square&logo=dart&logoColor=79A9C9" alt="Dart" />
+      <img src="https://img.shields.io/badge/Firebase-252A34?style=flat-square&logo=firebase&logoColor=B2A9DF" alt="Firebase" />
+      <p><img src="https://img.shields.io/badge/Status-Active%20Development-8174B9?style=flat-square" alt="Active development" /></p>
+    </td>
+  </tr>
+</table>
+
+<table width="100%">
+  <tr>
+    <td width="100%">
+      <h3>Peacock Paradise</h3>
+      <p>A modern travel website featuring destination articles, responsive interfaces and a custom editorial content management system.</p>
+      <img src="https://img.shields.io/badge/Next.js-252A34?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/React-252A34?style=flat-square&logo=react&logoColor=79A9C9" alt="React" />
+      <img src="https://img.shields.io/badge/JavaScript-252A34?style=flat-square&logo=javascript&logoColor=B2A9DF" alt="JavaScript" />
+      <p><img src="https://img.shields.io/badge/Category-Web%20Application-8174B9?style=flat-square" alt="Web application" /></p>
+    </td>
+  </tr>
+</table>
+
+<table width="100%">
+  <tr>
+    <td width="100%">
+      <h3>Taffy Tales</h3>
+      <p>A commercial e-commerce platform designed for sweets, confectionery products and customized gift boxes in Sri Lanka.</p>
+      <img src="https://img.shields.io/badge/E--Commerce-252A34?style=flat-square" alt="E-commerce" />
+      <p><img src="https://img.shields.io/badge/Status-In%20Development-8174B9?style=flat-square" alt="In development" /></p>
+    </td>
+  </tr>
+</table>
+
+<table width="100%">
+  <tr>
+    <td width="100%">
+      <h3>The Human Condition</h3>
+      <p>An atmospheric Metroidvania-inspired game prototype combining meaningful storytelling, world-building and interactive gameplay.</p>
+      <img src="https://img.shields.io/badge/Game%20Development-252A34?style=flat-square" alt="Game development" />
+      <img src="https://img.shields.io/badge/Game%20Design-252A34?style=flat-square" alt="Game design" />
+      <p><img src="https://img.shields.io/badge/Status-Prototype-8174B9?style=flat-square" alt="Prototype" /></p>
+    </td>
+  </tr>
+</table>
+
+<table width="100%">
+  <tr>
+    <td width="100%">
+      <h3>Warehouse Management System</h3>
+      <p>An enterprise-style desktop inventory management application developed using a structured three-tier software architecture.</p>
+      <img src="https://img.shields.io/badge/C%23-252A34?style=flat-square&logo=dotnet&logoColor=B2A9DF" alt="C#" />
+      <img src="https://img.shields.io/badge/.NET-252A34?style=flat-square&logo=dotnet&logoColor=B2A9DF" alt=".NET" />
+      <img src="https://img.shields.io/badge/ADO.NET-252A34?style=flat-square" alt="ADO.NET" />
+      <p><img src="https://img.shields.io/badge/Category-Desktop%20Application-8174B9?style=flat-square" alt="Desktop application" /></p>
+    </td>
+  </tr>
+</table>
+
+---
+
 
 ## Current Focus
 
