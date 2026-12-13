@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Dilruk Ambahera — Software Developer and AI Enthusiast" />
+  <img src="dilruk04-github-profile/assets/profile-banner.svg"
 </p>
 
 <p align="center">
