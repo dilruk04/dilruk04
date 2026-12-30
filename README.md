@@ -76,7 +76,7 @@ I am a Computer Science graduate with an interest in software engineering, artif
 
   <tr>
     <td width="100%">
-      <h3>Taffy Tales</h3>
+      <h3>Candy Cart</h3>
       <p>A commercial e-commerce platform designed for sweets, confectionery products and customized gift boxes in Sri Lanka.</p>
       <img src="https://img.shields.io/badge/E--Commerce-252A34?style=flat-square" alt="E-commerce" />
       <br />
